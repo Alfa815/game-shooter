@@ -1,0 +1,35 @@
+ALGORITMA PrankBateraiMeledak
+DEKLARASI
+    i : integer
+DESKRIPSI
+    OUTPUT "=================================="
+    OUTPUT "    APLIKASI CEK KESEHATAN BATERAI"
+    OUTPUT "=================================="
+    OUTPUT ""
+    OUTPUT "Baterai saat ini: 99%"
+    OUTPUT "Memulai diagnosa sistem..."
+    OUTPUT ""
+    
+    FOR i <- 1 TO 5 DO
+        OUTPUT "Loading ", i * 20, "%"
+        DELAY 800
+    ENDFOR
+    
+    OUTPUT ""
+    OUTPUT "PERINGATAN!!! SUHU BATERAI TINGGI"
+    DELAY 500
+    OUTPUT "Baterai: 100%"
+    DELAY 500
+    OUTPUT "3"
+    DELAY 500
+    OUTPUT "2" 
+    DELAY 500
+    OUTPUT "1"
+    DELAY 500
+    OUTPUT ""
+    OUTPUT "DUAAAAARRRR 💥💥💥"
+    OUTPUT ""
+    OUTPUT "WKWK KENA PRANK 😂"
+    OUTPUT "HP kamu aman 100%. Ini cuma game"
+    OUTPUT "=================================="
+END
